@@ -1,0 +1,8 @@
+{
+  "name": "RetroCam Instant",
+  "description": "A nostalgic instant camera experience with burst modes, filters, and AI-powered captions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
